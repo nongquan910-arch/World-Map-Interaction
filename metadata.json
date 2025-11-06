@@ -1,0 +1,5 @@
+{
+  "name": "Interactive GeoJSON Map",
+  "description": "A simple, interactive map application that displays information about countries when a user hovers or taps on them. Built with React, Leaflet, and Tailwind CSS.",
+  "requestFramePermissions": []
+}
